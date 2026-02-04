@@ -1,0 +1,32 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #70c5ce;
+    font-family: Arial, sans-serif;
+}
+canvas {
+    border: 2px solid #000;
+    background-color: #70c5ce;
+}
+#gameOver {
+  position: absolute;
+  top: 50%;         
+  left: 34%;         
+  transform: translate(-50%, -50%);
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+  font-weight: bold;
+  z-index: 10;
+  pointer-events: none;
+}
+#skinSelector { 
+    margin-top: 10px;
+}
+#skinSelector button {
+    margin: 0 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
